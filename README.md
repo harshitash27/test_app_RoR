@@ -1,1 +1,1 @@
-Hello, I am changing the text here so that i can change it in the git 
+First test repo on RoR test web application by Harshita
